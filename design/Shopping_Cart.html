@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Sella</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aa2ed859cf382ba6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-off-white': '#F8F7F4',
+        'charcoal-black': '#242424',
+        'warm-terracotta': '#B66A45',
+        'light-beige': '#EAE4DA',
+        'dark-grey': '#333333',
+        'primary': '#242424',
+        'on-primary': '#FFFFFF',
+        'accent': '#B66A45',
+        'terracotta-deep': '#904C29',
+        'on-terracotta-deep': '#FFFFFF',
+        'terracotta-soft': '#FFEDE6',
+        'on-terracotta-soft': '#351000',
+        'surface': '#F8F7F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE4DA',
+        'surface-container-high': '#E8E2D8',
+        'on-surface': '#333333',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#787776',
+        'outline-variant': '#CBC6BC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section-sm': '32px',
+        'section-md': '48px',
+        'section-lg': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl h-16 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../homepage/Homepage.html" aria-label="Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </a>
+          <a href="../homepage/Homepage.html" class="inline-flex items-center gap-gutter-xs">
+            <span class="font-display text-headline-md text-charcoal-black tracking-tight">Sella</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+          </a>
+        </div>
+        <nav aria-label="Primary categories" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../category-listing/CategoryListing.html" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep">Categories</a>
+          <a href="../all-products/AllProducts.html" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep">All Chairs</a>
+          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep">About Us</a>
+          <a href="../contact-us/ContactUs.html" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep">Contact</a>
+        </nav>
+        <div class="flex items-center gap-gutter-xs">
+          <a href="../wishlist/Wishlist.html" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+          </a>
+          <a href="ShoppingCart.html" aria-label="Shopping bag" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-charcoal-black">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin sm:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+      <div class="flex items-end justify-between gap-gutter-md">
+        <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-charcoal-black">Shopping Bag</h1>
+        <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2 items</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Cart Items -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <article class="flex gap-gutter-md p-gutter-md rounded-lg bg-surface-container-lowest border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJQguAoo5TBiFpWD2RjGFnlwb6BYOtA28AKYAHf1PkjdIe4EZ19b-nH6Xvh_OHcktAz28h11DS3-3N0R9Grv90F1YATH9RgxgFwDwEVCUXikbgu3t_llqZN5yJ5rs_mhS_BznOjQ6LJnDxzthW9O4qcA4e4eOisVoWYXEZ0dED5H7VqD75w72uY8kcgIAGWgYP9d8VKVqfeaZNcILOmNoPJ_qLEWtZvK55UGgQl0cMLONmNQ-aLrJ3xT9uxQSI" alt="Aurelia Boucle Lounge" class="w-24 h-28 object-cover rounded-md bg-surface-container shrink-0" data-stitch-original-src="7c6c9cb7b0ff34f2===../../images/prod_aurelia_lounge.jpg">
+            <div class="flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-title text-title-md text-charcoal-black">Aurelia Boucle Lounge</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant">Warm Terracotta • Solid Oak</p>
+                </div>
+                <span class="font-mono text-mono-md text-charcoal-black tabular-nums">$389</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <div class="inline-flex items-center rounded-full border border-outline-variant">
+                  <button type="button" aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">remove</span></button>
+                  <span class="w-6 text-center font-mono text-mono-sm tabular-nums">1</span>
+                  <button type="button" aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span></button>
+                </div>
+                <button type="button" aria-label="Remove item" class="text-on-surface-variant hover:text-error">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete_outline</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex gap-gutter-md p-gutter-md rounded-lg bg-surface-container-lowest border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqV19kpbglB6UWpV51smVxuUeQztQehjA3U7p8FIzEUCdshgCvuIKFOi0_OCsXo9_4iQUHkkquU8-LbhC4Ik_zZjTNAKy9wWS9m-dxnEOMcc8SC71ZgalTublog1qxB3dq0L0ZsQkhPosStJZCacD5OYOXN1VWXuzx5e1OnT9mJP5TLRCGdPjUsl45Icl0p86rFnvN1X9DWMq3aq4njPDf08jpYBBEj8Xj-jCj8hgMPbu3UoDg8aveoGfR" alt="Kanso Ash Dining" class="w-24 h-28 object-cover rounded-md bg-surface-container shrink-0" data-stitch-original-src="aa528105df10eea2===../../images/prod_kanso_dining.jpg">
+            <div class="flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-title text-title-md text-charcoal-black">Kanso Ash Dining</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant">Ebonized Ash • Paper Cord</p>
+                </div>
+                <span class="font-mono text-mono-md text-charcoal-black tabular-nums">$245</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <div class="inline-flex items-center rounded-full border border-outline-variant">
+                  <button type="button" aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">remove</span></button>
+                  <span class="w-6 text-center font-mono text-mono-sm tabular-nums">1</span>
+                  <button type="button" aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span></button>
+                </div>
+                <button type="button" aria-label="Remove item" class="text-on-surface-variant hover:text-error">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete_outline</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Order Summary -->
+        <aside class="lg:col-span-5 p-gutter-xl rounded-lg bg-surface-container-lowest border border-outline-variant flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-charcoal-black">Order Summary</h2>
+          <div class="flex flex-col gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+            <div class="flex items-center justify-between font-body text-body-md">
+              <span class="text-on-surface-variant">Subtotal</span>
+              <span class="font-mono text-mono-md text-charcoal-black tabular-nums">$634</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-md">
+              <span class="text-on-surface-variant">Delivery</span>
+              <span class="font-body text-body-sm text-terracotta-deep">Calculated at checkout</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-lg text-charcoal-black">Estimated Total</span>
+            <span class="font-mono text-headline-md text-charcoal-black tabular-nums">$634</span>
+          </div>
+          <button type="button" class="w-full min-h-12 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-dark-grey">Proceed to Checkout</button>
+          <a href="../contact-us/ContactUs.html" class="w-full min-h-11 inline-flex items-center justify-center gap-gutter-xs rounded-full bg-surface-container text-charcoal-black border border-outline-variant font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md text-terracotta-deep" aria-hidden="true">chat</span>
+            <span>Order via WhatsApp</span>
+          </a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="bg-charcoal-black text-warm-off-white pt-section-md pb-section-lg mt-section-md">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+        <span class="font-display text-headline-md text-on-primary">Sella</span>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

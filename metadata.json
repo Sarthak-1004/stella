@@ -1,0 +1,6 @@
+{
+  "name": "Sella",
+  "description": "Curated seating studio offering 60+ chair designs across dining, ergonomic office, lounge, and outdoor living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Boucle Lounge — Sella</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aa2ed859cf382ba6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-off-white': '#F8F7F4',
+        'charcoal-black': '#242424',
+        'warm-terracotta': '#B66A45',
+        'light-beige': '#EAE4DA',
+        'dark-grey': '#333333',
+        'primary': '#242424',
+        'on-primary': '#FFFFFF',
+        'accent': '#B66A45',
+        'terracotta-deep': '#904C29',
+        'on-terracotta-deep': '#FFFFFF',
+        'terracotta-soft': '#FFEDE6',
+        'on-terracotta-soft': '#351000',
+        'surface': '#F8F7F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE4DA',
+        'surface-container-high': '#E8E2D8',
+        'on-surface': '#333333',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#787776',
+        'outline-variant': '#CBC6BC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section-sm': '32px',
+        'section-md': '48px',
+        'section-lg': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface pb-24 lg:pb-0">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="../all-products/AllProducts.html" aria-label="Back to All Chairs" class="inline-flex items-center gap-gutter-xs text-charcoal-black hover:text-terracotta-deep">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span class="font-label text-label-md">Back</span>
+        </a>
+        <span class="font-title text-title-md text-charcoal-black">Product Details</span>
+        <div class="flex items-center gap-gutter-xs">
+          <button id="pd-wishlist" type="button" aria-label="Save to wishlist" class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-charcoal-black">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+          </button>
+          <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping bag" class="relative w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-charcoal-black">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="pd-bag-count" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-sm tabular-nums">1</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin sm:px-gutter-xl py-gutter-lg flex flex-col gap-section-md">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Product Image Gallery -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-md" aria-label="Product gallery">
+          <div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container border border-outline-variant">
+            <img id="pd-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCJQguAoo5TBiFpWD2RjGFnlwb6BYOtA28AKYAHf1PkjdIe4EZ19b-nH6Xvh_OHcktAz28h11DS3-3N0R9Grv90F1YATH9RgxgFwDwEVCUXikbgu3t_llqZN5yJ5rs_mhS_BznOjQ6LJnDxzthW9O4qcA4e4eOisVoWYXEZ0dED5H7VqD75w72uY8kcgIAGWgYP9d8VKVqfeaZNcILOmNoPJ_qLEWtZvK55UGgQl0cMLONmNQ-aLrJ3xT9uxQSI" alt="Aurelia Boucle Lounge Chair front view" class="w-full h-full object-cover" data-stitch-original-src="7c6c9cb7b0ff34f2===../../images/prod_aurelia_lounge.jpg">
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-img="../../images/prod_aurelia_lounge.jpg" class="pd-thumb aspect-[3/4] rounded-md overflow-hidden border-2 border-charcoal-black bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJQguAoo5TBiFpWD2RjGFnlwb6BYOtA28AKYAHf1PkjdIe4EZ19b-nH6Xvh_OHcktAz28h11DS3-3N0R9Grv90F1YATH9RgxgFwDwEVCUXikbgu3t_llqZN5yJ5rs_mhS_BznOjQ6LJnDxzthW9O4qcA4e4eOisVoWYXEZ0dED5H7VqD75w72uY8kcgIAGWgYP9d8VKVqfeaZNcILOmNoPJ_qLEWtZvK55UGgQl0cMLONmNQ-aLrJ3xT9uxQSI" alt="Front view" class="w-full h-full object-cover" data-stitch-original-src="7c6c9cb7b0ff34f2===../../images/prod_aurelia_lounge.jpg">
+            </button>
+            <button type="button" data-img="../../images/prod_aurelia_detail_2.jpg" class="pd-thumb aspect-[3/4] rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDihramy4CaHQGomfg18P_QZ4xtHNNyjcTjPmIgdlcASeEf3IBg0shUTByWjN5PSUNFRJ9P5mHXJZCSgTKTc3IJR7GJ_H-HkejOliC3Ghw5ZB9dQs0-wwtaIx2sT3C3eKYQBdhEy1mSBebgAU5hktJypsqHJmzpEcvs1KTOuUpMEp03KSCkDGvjW6iuA673hvgBEvUazNOeLmraH3K9yEczojN0iPjWY3xxpzS20_gZlhH5voZwrn70THdJQexYWik" alt="Side profile" class="w-full h-full object-cover" data-stitch-original-src="e92628f60e0e7fee===../../images/prod_aurelia_detail_2.jpg">
+            </button>
+            <button type="button" data-img="../../images/prod_aurelia_detail_1.jpg" class="pd-thumb aspect-[3/4] rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRl0ZvZ-5oMRsWFX4Um5bLBaCgJdaChojKuorE4dgaX3oJKdx9J2lzaB2UvDpbeqJsoTc9h_u2wmo1jlGh-6Iv0-mjeBedEB7Jr8o1IFOuAm-mejsaSpI17SOoMUwix7OOzaXEx1H1G3gMa1uD2yuSD8gGRRBib6nJ3oqy9zVmzAc11U1ZiGmcmcyztA8O3MHfutqxoKouJ0w7QD7zwrpFOswp4l12U2O6r_MvCYOOVfFcqsV5eTIqlol-jN1CFw" alt="Upholstery and oak detail" class="w-full h-full object-cover" data-stitch-original-src="b16106e9f39f505e===../../images/prod_aurelia_detail_1.jpg">
+            </button>
+          </div>
+        </section>
+
+        <!-- Product Info & Actions -->
+        <section class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-terracotta-deep uppercase">Lounge Chairs</span>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-accent text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">4.9 (124 reviews)</span>
+              </div>
+            </div>
+            <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-charcoal-black text-balance">Aurelia Boucle Lounge</h1>
+            <div class="flex items-baseline gap-gutter-md pt-gutter-xs">
+              <span class="font-mono text-headline-md text-charcoal-black tabular-nums">$389</span>
+              <span class="font-mono text-mono-md text-on-surface-variant line-through tabular-nums">$459</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-terracotta-deep text-on-terracotta-deep font-label text-label-md tabular-nums">Save 15%</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-on-surface text-pretty">
+            Sculpted for relaxed reading corners and modern living spaces. Upholstered in tactile woven boucle over high-resilience foam, anchored by solid European oak legs.
+          </p>
+
+          <!-- Available Colours -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-charcoal-black">Colour: <span id="selected-colour" class="text-on-surface-variant">Warm Terracotta</span></span>
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" data-colour="Warm Terracotta" aria-label="Warm Terracotta" class="colour-swatch w-9 h-9 rounded-full bg-accent ring-2 ring-offset-2 ring-charcoal-black"></button>
+              <button type="button" data-colour="Oatmeal Cream" aria-label="Oatmeal Cream" class="colour-swatch w-9 h-9 rounded-full bg-light-beige border border-outline-variant"></button>
+              <button type="button" data-colour="Charcoal" aria-label="Charcoal" class="colour-swatch w-9 h-9 rounded-full bg-charcoal-black border border-outline-variant"></button>
+            </div>
+          </div>
+
+          <!-- Specifications: Material & Dimensions -->
+          <div class="grid grid-cols-2 gap-gutter-md p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+            <div>
+              <span class="font-label text-label-md text-on-surface-variant">Material</span>
+              <p class="font-body text-body-md text-charcoal-black mt-gutter-xs">Textured Boucle &amp; Solid Oak</p>
+            </div>
+            <div>
+              <span class="font-label text-label-md text-on-surface-variant">Dimensions</span>
+              <p class="font-mono text-mono-sm text-charcoal-black mt-gutter-xs tabular-nums">74W × 78D × 76H cm</p>
+            </div>
+          </div>
+
+          <!-- Quantity Selector & Desktop CTAs -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-md text-charcoal-black">Quantity</span>
+              <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-lowest">
+                <button id="qty-minus" type="button" aria-label="Decrease quantity" class="w-10 h-10 flex items-center justify-center text-charcoal-black">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+                </button>
+                <span id="qty-val" class="w-8 text-center font-mono text-mono-md text-charcoal-black tabular-nums">1</span>
+                <button id="qty-plus" type="button" aria-label="Increase quantity" class="w-10 h-10 flex items-center justify-center text-charcoal-black">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex items-center gap-gutter-md">
+              <button id="desktop-add-btn" type="button" class="flex-1 min-h-12 px-gutter-xl rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-dark-grey">Add to Cart — $389</button>
+              <a href="../contact-us/ContactUs.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-xl rounded-full bg-terracotta-deep text-on-terracotta-deep font-label text-label-lg">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>WhatsApp Enquiry</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Related Products -->
+      <section class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-outline-variant">
+        <h2 class="font-headline text-headline-md text-charcoal-black">Related Chairs</h2>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <a href="ProductDetails.html" class="rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+            <div class="aspect-[3/4] bg-surface-container"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDuXxse5AfwOHBPr58wNIQt5LcYw78-h4OELTKZb59tDHacKOO5iQY6XGskDjdj9sKejXMQ-LETyisB5XuZVM-Mgvo7KJaJdPTgCwmrVTX7C5kNWD8lLKtF4OYv3qY6DMxT4K-WfE_gvgw3PhvQvKoc_ThsVZzqDv_uvVFvAwt4PBLOCD9kwHpNaxvPOo3SfEJr-HnwhsVMu3jMQ1bfGR-a8h_AJFZk4Lb6FXEIan14CAEregXLcteWmYBz9nA" alt="Solis Swivel Recliner" class="w-full h-full object-cover" data-stitch-original-src="b7c7e85924432052===../../images/prod_solis_recliner.jpg"></div>
+            <div class="p-gutter-md">
+              <h3 class="font-title text-title-md text-charcoal-black">Solis Swivel Recliner</h3>
+              <p class="font-mono text-mono-md text-charcoal-black tabular-nums mt-gutter-xs">$540</p>
+            </div>
+          </a>
+          <a href="ProductDetails.html" class="rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+            <div class="aspect-[3/4] bg-surface-container"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBqV19kpbglB6UWpV51smVxuUeQztQehjA3U7p8FIzEUCdshgCvuIKFOi0_OCsXo9_4iQUHkkquU8-LbhC4Ik_zZjTNAKy9wWS9m-dxnEOMcc8SC71ZgalTublog1qxB3dq0L0ZsQkhPosStJZCacD5OYOXN1VWXuzx5e1OnT9mJP5TLRCGdPjUsl45Icl0p86rFnvN1X9DWMq3aq4njPDf08jpYBBEj8Xj-jCj8hgMPbu3UoDg8aveoGfR" alt="Kanso Ash Dining" class="w-full h-full object-cover" data-stitch-original-src="aa528105df10eea2===../../images/prod_kanso_dining.jpg"></div>
+            <div class="p-gutter-md">
+              <h3 class="font-title text-title-md text-charcoal-black">Kanso Ash Dining</h3>
+              <p class="font-mono text-mono-md text-charcoal-black tabular-nums mt-gutter-xs">$245</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Mobile Bottom Purchase / Enquiry Bar -->
+    <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-sm">
+      <a href="../contact-us/ContactUs.html" aria-label="WhatsApp Enquiry" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-lg rounded-full bg-surface-container text-charcoal-black border border-outline-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-title-md text-terracotta-deep" aria-hidden="true">chat</span>
+        <span>Enquire</span>
+      </a>
+      <button id="mobile-add-btn" type="button" class="flex-1 min-h-12 px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-lg tabular-nums">
+        Add to Cart — $389
+      </button>
+    </div>
+
+    <footer class="bg-charcoal-black text-warm-off-white pt-section-md pb-section-lg mt-section-md">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-md text-on-primary">Sella</span>
+          <p class="font-body text-body-sm text-surface-container">Curated seating studio offering 60+ chair designs.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const mainImg = document.getElementById('pd-main-img');
+      document.querySelectorAll('.pd-thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (mainImg) mainImg.src = btn.getAttribute('data-img') || '';
+          document.querySelectorAll('.pd-thumb').forEach((b) => b.classList.remove('border-2', 'border-charcoal-black'));
+          btn.classList.add('border-2', 'border-charcoal-black');
+        });
+      });
+
+      const colourLabel = document.getElementById('selected-colour');
+      document.querySelectorAll('.colour-swatch').forEach((sw) => {
+        sw.addEventListener('click', () => {
+          if (colourLabel) colourLabel.textContent = sw.getAttribute('data-colour') || '';
+          document.querySelectorAll('.colour-swatch').forEach((s) => s.classList.remove('ring-2', 'ring-offset-2', 'ring-charcoal-black'));
+          sw.classList.add('ring-2', 'ring-offset-2', 'ring-charcoal-black');
+        });
+      });
+
+      let qty = 1;
+      const qtyVal = document.getElementById('qty-val');
+      document.getElementById('qty-minus')?.addEventListener('click', () => {
+        qty = Math.max(1, qty - 1);
+        if (qtyVal) qtyVal.textContent = String(qty);
+      });
+      document.getElementById('qty-plus')?.addEventListener('click', () => {
+        qty += 1;
+        if (qtyVal) qtyVal.textContent = String(qty);
+      });
+
+      const bagBadge = document.getElementById('pd-bag-count');
+      let bag = 1;
+      function addBag() {
+        bag += qty;
+        if (bagBadge) bagBadge.textContent = String(bag);
+      }
+      document.getElementById('mobile-add-btn')?.addEventListener('click', addBag);
+      document.getElementById('desktop-add-btn')?.addEventListener('click', addBag);
+    })();
+  </script>
+
+
+</body></html>

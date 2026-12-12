@@ -1,0 +1,813 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sella — Find the Perfect Chair for Every Space</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aa2ed859cf382ba6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-off-white': '#F8F7F4',
+        'charcoal-black': '#242424',
+        'warm-terracotta': '#B66A45',
+        'light-beige': '#EAE4DA',
+        'dark-grey': '#333333',
+        'primary': '#242424',
+        'on-primary': '#FFFFFF',
+        'accent': '#B66A45',
+        'terracotta-deep': '#904C29',
+        'on-terracotta-deep': '#FFFFFF',
+        'terracotta-soft': '#FFEDE6',
+        'on-terracotta-soft': '#351000',
+        'surface': '#F8F7F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EF',
+        'surface-container': '#EAE4DA',
+        'surface-container-high': '#E8E2D8',
+        'on-surface': '#333333',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#787776',
+        'outline-variant': '#CBC6BC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section-sm': '32px',
+        'section-md': '48px',
+        'section-lg': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-terracotta-soft selection:text-on-terracotta-soft">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl h-16 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+
+          <a href="#top" class="inline-flex items-center gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+            <span class="font-display text-headline-md text-charcoal-black tracking-tight" data-design-text-token="headline-md">Sella</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <!-- Desktop Categories Navigation -->
+        <nav aria-label="Primary categories" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep transition-colors duration-state-change" data-design-text-token="label-lg">Categories</a>
+          <a href="#bestsellers" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep transition-colors duration-state-change" data-design-text-token="label-lg">Bestsellers</a>
+          <a href="#collection" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep transition-colors duration-state-change" data-design-text-token="label-lg">Collection</a>
+          <a href="#why-us" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep transition-colors duration-state-change" data-design-text-token="label-lg">Craft &amp; Care</a>
+          <a href="#footer" class="font-label text-label-lg text-on-surface hover:text-terracotta-deep transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Utility Icons -->
+        <div class="flex items-center gap-gutter-xs">
+          <button id="search-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search chairs" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+
+          <a href="#bestsellers" aria-label="Wishlist, 2 saved chairs" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            <span id="wishlist-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-gutter-xs rounded-full bg-terracotta-deep text-on-terracotta-deep font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">2</span>
+            </span>
+          </a>
+
+          <button id="bag-button" type="button" aria-label="Shopping bag, 1 item" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-charcoal-black hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="bag-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">1</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="search-bar-panel" hidden class="border-t border-outline-variant bg-surface-container-low px-page-margin py-gutter-md">
+        <form class="max-w-7xl mx-auto flex items-center gap-gutter-sm" onsubmit="event.preventDefault();">
+          <label for="header-search-input" class="sr-only">Search 60+ chairs</label>
+          <input id="header-search-input" type="search" placeholder="Search dining, ergonomic, lounge chairs..." class="flex-1 min-h-10 px-gutter-lg rounded-full bg-surface-container-lowest border border-outline-variant font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-accent">
+          <button type="submit" class="min-h-10 px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-md">
+            <span data-design-text-token="label-md">Search</span>
+          </button>
+        </form>
+      </div>
+    </header>
+
+    <!-- Mobile Slide-Out Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-charcoal-black/50"></div>
+      <aside class="relative w-80 max-w-[85vw] min-h-screen bg-surface p-gutter-xl flex flex-col justify-between z-10 border-r border-outline-variant overflow-y-auto">
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="flex items-center justify-between">
+            <span class="font-display text-headline-md text-charcoal-black" data-design-text-token="headline-md">Sella</span>
+            <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container text-charcoal-black">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <nav aria-label="Mobile menu" class="flex flex-col gap-gutter-md">
+            <a href="#categories" class="drawer-link py-gutter-sm border-b border-outline-variant font-title text-title-md text-charcoal-black">All 14 Chair Categories</a>
+            <a href="#bestsellers" class="drawer-link py-gutter-sm border-b border-outline-variant font-title text-title-md text-charcoal-black">Bestselling Chairs</a>
+            <a href="#collection" class="drawer-link py-gutter-sm border-b border-outline-variant font-title text-title-md text-charcoal-black">Designed for Every Comfort</a>
+            <a href="#why-us" class="drawer-link py-gutter-sm border-b border-outline-variant font-title text-title-md text-charcoal-black">Why Choose Us</a>
+            <a href="#testimonials" class="drawer-link py-gutter-sm border-b border-outline-variant font-title text-title-md text-charcoal-black">Customer Reviews</a>
+            <a href="#footer" class="drawer-link py-gutter-sm font-title text-title-md text-charcoal-black">Contact &amp; Showroom</a>
+          </nav>
+        </div>
+
+        <div class="pt-gutter-xl border-t border-outline-variant flex flex-col gap-gutter-sm">
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Need help choosing a chair?</p>
+          <a href="#whatsapp-enquiry" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg rounded-full bg-terracotta-deep text-on-terracotta-deep font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">Chat on WhatsApp</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- B. Hero Section -->
+      <section class="relative w-full overflow-hidden bg-surface-container">
+        <div class="relative min-h-[540px] sm:min-h-[600px] lg:min-h-[660px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2b4evE2OEsGpq82mp7oOhzoeWiSvvFbNle8A-pNMpBugepSGcf5L-tCKhAPZthM66nYRvVa0ljoKmZNzGe-4ziREG8znwhcyGWN1UrGk-TR3Ms9JOBqRnixwOm8VadcpRIFY-ijvC9_2FoTDMs7SWv5TfUZdZih9x9X97IAL5yKg8xqWD8XYbVx1hGekgxtiKWzpMp7G8hvWSM7vMkwph1bYiDDGMFGdBFJOQjzwDD5hi32_e" alt="Sunlit modern dining room featuring solid oak and warm terracotta boucle chairs" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="8efc243e2a8084d9===../../images/hero_chairs.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-black/95 via-charcoal-black/70 to-charcoal-black/20"></div>
+
+          <div class="relative z-10 w-full max-w-7xl mx-auto px-page-margin sm:px-gutter-xl pb-section-sm pt-section-lg flex flex-col gap-gutter-md">
+            <span class="inline-flex self-start items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest/90 text-charcoal-black font-label text-label-md tabular-nums" data-design-text-token="label-md">
+              60+ Architectural Chair Designs
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile sm:text-display-lg text-on-primary text-balance max-w-xl">
+              Find the Perfect Chair for Every Space
+            </h1>
+
+            <p class="font-body text-body-lg text-warm-off-white text-pretty max-w-md" data-design-text-token="body-lg">
+              Discover 60+ styles designed for comfort, quality and everyday living.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-12 px-gutter-xl py-gutter-md rounded-full bg-terracotta-deep text-on-terracotta-deep transition-colors duration-state-change hover:bg-charcoal-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-off-white">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Collection</span>
+              </a>
+
+              <a href="#categories" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-12 px-gutter-xl py-gutter-md rounded-full bg-surface-container-lowest text-charcoal-black transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse Categories</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Shop by Category -->
+      <section id="categories" class="py-section-md bg-surface">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-charcoal-black" data-design-text-token="headline-lg-mobile">Shop by Category</h2>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs text-balance" data-design-text-token="body-md">Swipe to explore seating tailored to every room.</p>
+            </div>
+            <a href="#bestsellers" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-terracotta-deep shrink-0">
+              <span data-design-text-token="label-md">View All</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Horizontal Scrolling Visual Category Cards -->
+          <div class="flex gap-gutter-md overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-xs lg:grid lg:grid-cols-5">
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="snap-start shrink-0 w-40 sm:w-48 lg:w-auto group rounded-lg bg-surface-container overflow-hidden border border-outline-variant transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgrS4ieU5Z44ZzYAQw9l32pGAWOab8EnMeolvJZ-xbbpb_5Ks93bsOXkwb3lAityct9WETx-3dzPK1SihARggZXER7Nh9_T-_X_LdgUITeiehkinZZ-SpnZ2HODCBgKSwutNArquGW71Jgr5HGOvhwoZOyinWyZna9YSnZ1qwsScMMhPz49dIWMQ2CajwYLm_RNalYntIgMrQ8tIfsR36PuTZ6ialGizWVM_oobTy1t_ZOHZ0" alt="Ergonomic and office chairs" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="0e6b9e689f51a9de===../../images/cat_office.jpg">
+              </div>
+              <div class="p-gutter-md">
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Office Chairs</h3>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">10 styles</p>
+              </div>
+            </a>
+
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="snap-start shrink-0 w-40 sm:w-48 lg:w-auto group rounded-lg bg-surface-container overflow-hidden border border-outline-variant transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhKaI_6iHVbFRoEzBsLbFWXabGTQF0DRapCBew_Fk3X0msBexaYz64jxJYZ4C2DAHMB4w5_dVb4XtuD4YnRVE2cCA_T0yfW4HklIPCl6T-M0RzcUyRwUqniaaK3QEKmEJVpzykUWkJni7R1MBuheJK8eAhcLHQdgQoc3dhlOsrxdmfgbY__x0VSyZ6ZJb0vZz1XC5F60X1s5NjqVJ7hnYvhG7oBTRI8kHmzPADe8rB-46s6hQ" alt="Solid wood and woven dining chairs" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="d701c9721c664380===../../images/cat_dining.jpg">
+              </div>
+              <div class="p-gutter-md">
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Dining Chairs</h3>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">12 styles</p>
+              </div>
+            </a>
+
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="snap-start shrink-0 w-40 sm:w-48 lg:w-auto group rounded-lg bg-surface-container overflow-hidden border border-outline-variant transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCncVSrZG46LJ3trVPsgKulqzGIysTIG3RB2m3rx6IiPc1vqZdcgBe6rTQ-43_KBFZRjDyIlXv08Ifxr-zM1qN5XbsnQwT6ntBhvpllXhUTf6rI-k1mtVR0psxJtmyxjn5a1WYTinLJIIVPmH0uV_Zy6JfcS1VZR0mPVZ8KtCI4XtHbNyCXtunZEbcCy7VQIDD1MFzXIF0HaquVWvmG4-Wm32eYh4U17-EX136ZvUcKROoiiLY" alt="Terracotta leather lounge chairs" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="30472aa1c5b2e168===../../images/cat_lounge.jpg">
+              </div>
+              <div class="p-gutter-md">
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Lounge Chairs</h3>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">8 styles</p>
+              </div>
+            </a>
+
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="snap-start shrink-0 w-40 sm:w-48 lg:w-auto group rounded-lg bg-surface-container overflow-hidden border border-outline-variant transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9yDihBUFVMvJIRJBBTZeAaf0YJtt2AOfzBT0-6QqjYal0EPEqdKWK9u58FED-uOWDozXU4HgkDaxLlxou4DvpQ4FbFhuCU0uwIKekhLbhCBZEWdFdA9pXZDOmXKTn3C4ObzRr5_aJMY3O-xbgw9h71q519mKOEDYkKDUxpGKyoBvT4smWt7HtxFjHmof-MBMCy_hwplATSLjP9cx0USwCiPU7YURxSnVujHMPZFDQd-Y" alt="Minimalist ash wood bar stools" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="eb5ad9675cf3ffec===../../images/cat_bar.jpg">
+              </div>
+              <div class="p-gutter-md">
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Bar Chairs</h3>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">6 styles</p>
+              </div>
+            </a>
+
+            <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="snap-start shrink-0 w-40 sm:w-48 lg:w-auto group rounded-lg bg-surface-container overflow-hidden border border-outline-variant transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCB7G-xupOHVTmE-5LY3-jH6tqeS8cTQQ7s3THwS9XXede-Q2LX2DiQHZZHxzO7-UuroK-jWG6nMgaqDZhn5q6AiGHKFI-aps8ZLiILos2wkbui0KW9eUF1qxy_AwwVDLG1FhOrIHXxi6Ix0EIg86hxiM_Ve6SSn9CgKtAFuK9TFK2aCSsqv96giYcEvqziSP-_IT9xC6pC_HIaZPPjVjYzc74UnzuzlMhqMBjG6gfDFvbtmjjC" alt="Teak and woven rope outdoor chairs" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="55ca9eaeb74874d7===../../images/cat_outdoor.jpg">
+              </div>
+              <div class="p-gutter-md">
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Outdoor Chairs</h3>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">7 styles</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- All 14 Categories Quick Browse Strip -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs" aria-label="All chair categories">
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Executive Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Ergonomic Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Wooden Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Plastic Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Gaming Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Visitor Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Recliner Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Folding Chairs</a>
+            <a href="#bestsellers" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-charcoal-black font-label text-label-md hover:bg-charcoal-black hover:text-on-primary transition-colors duration-state-change">Study Chairs</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Bestselling Chairs (2-column mobile grid) -->
+      <section id="bestsellers" class="py-section-md bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-charcoal-black" data-design-text-token="headline-lg-mobile">Bestselling Chairs</h2>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Most-loved silhouettes ready to ship.</p>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">60+ Styles</span>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md sm:gap-gutter-lg items-stretch">
+
+            <!-- Product 1: Aurelia Boucle Lounge -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJQguAoo5TBiFpWD2RjGFnlwb6BYOtA28AKYAHf1PkjdIe4EZ19b-nH6Xvh_OHcktAz28h11DS3-3N0R9Grv90F1YATH9RgxgFwDwEVCUXikbgu3t_llqZN5yJ5rs_mhS_BznOjQ6LJnDxzthW9O4qcA4e4eOisVoWYXEZ0dED5H7VqD75w72uY8kcgIAGWgYP9d8VKVqfeaZNcILOmNoPJ_qLEWtZvK55UGgQl0cMLONmNQ-aLrJ3xT9uxQSI" alt="Aurelia Boucle Lounge Chair in warm terracotta" class="w-full h-full object-cover" data-stitch-original-src="7c6c9cb7b0ff34f2===../../images/prod_aurelia_lounge.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-terracotta-deep text-on-terracotta-deep font-label text-label-md tabular-nums">
+                  <span data-design-text-token="label-md">-15%</span>
+                </span>
+                <button type="button" aria-label="Save Aurelia Boucle Lounge to wishlist" class="wishlist-btn absolute top-gutter-sm right-gutter-sm w-9 h-9 rounded-full bg-surface-container-lowest text-charcoal-black flex items-center justify-center border border-outline-variant transition-colors duration-state-change hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-accent text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4.9 (124)</span>
+                </div>
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Aurelia Boucle Lounge</h3>
+                <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+                  <span class="font-mono text-mono-md text-charcoal-black tabular-nums" data-design-text-token="mono-md">$389</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="mono-sm">$459</span>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+                <button type="button" data-product="Aurelia Boucle Lounge" data-price="$389" class="add-to-cart-btn flex-1 min-h-[40px] px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change hover:bg-dark-grey">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+                <button type="button" aria-label="Quick view Aurelia Boucle Lounge" data-qv-name="Aurelia Boucle Lounge" data-qv-price="$389" data-qv-img="../../images/prod_aurelia_lounge.jpg" data-qv-material="Terracotta Boucle &amp; Solid Oak" class="quick-view-btn w-10 h-10 shrink-0 rounded-full bg-surface-container text-charcoal-black flex items-center justify-center hover:bg-surface-container-high transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2: Kanso Ash Dining -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqV19kpbglB6UWpV51smVxuUeQztQehjA3U7p8FIzEUCdshgCvuIKFOi0_OCsXo9_4iQUHkkquU8-LbhC4Ik_zZjTNAKy9wWS9m-dxnEOMcc8SC71ZgalTublog1qxB3dq0L0ZsQkhPosStJZCacD5OYOXN1VWXuzx5e1OnT9mJP5TLRCGdPjUsl45Icl0p86rFnvN1X9DWMq3aq4njPDf08jpYBBEj8Xj-jCj8hgMPbu3UoDg8aveoGfR" alt="Kanso Ash Dining Chair in matte black" class="w-full h-full object-cover" data-stitch-original-src="aa528105df10eea2===../../images/prod_kanso_dining.jpg">
+                <button type="button" aria-label="Save Kanso Ash Dining to wishlist" class="wishlist-btn absolute top-gutter-sm right-gutter-sm w-9 h-9 rounded-full bg-surface-container-lowest text-charcoal-black flex items-center justify-center border border-outline-variant transition-colors duration-state-change hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-accent text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4.8 (86)</span>
+                </div>
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Kanso Ash Dining</h3>
+                <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+                  <span class="font-mono text-mono-md text-charcoal-black tabular-nums" data-design-text-token="mono-md">$245</span>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+                <button type="button" data-product="Kanso Ash Dining" data-price="$245" class="add-to-cart-btn flex-1 min-h-[40px] px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change hover:bg-dark-grey">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+                <button type="button" aria-label="Quick view Kanso Ash Dining" data-qv-name="Kanso Ash Dining" data-qv-price="$245" data-qv-img="../../images/prod_kanso_dining.jpg" data-qv-material="Ebonized Ash &amp; Paper Cord" class="quick-view-btn w-10 h-10 shrink-0 rounded-full bg-surface-container text-charcoal-black flex items-center justify-center hover:bg-surface-container-high transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3: Verona Ergonomic Task -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRsKTZQCF8mOYCVYlDOFquZmpZmMDnk6b6xKvI0Lob4FXAf-C2sGj-jQIaQo8C3JZozO5g4UvqsnHQMRj7eJPslvJTshb1fXKXE46sW9fyPsMFzWBG-Gs7MbR9g9ti2NEf9RYqir8m43dCt2MFLO7ZQxRnbccb6f82j01i_OiYQmSmmmAzHLjbLm4iyRv5bgzWgVTJCAmh6n7vRooBT4WRbrFM8ihnRzY4XOVLpQPl6qnpV0d3lnt0ES_yRP-dLg" alt="Verona Ergonomic Task Chair in stone grey mesh" class="w-full h-full object-cover" data-stitch-original-src="702c282169e9734c===../../images/prod_verona_ergonomic.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-terracotta-deep text-on-terracotta-deep font-label text-label-md tabular-nums">
+                  <span data-design-text-token="label-md">-12%</span>
+                </span>
+                <button type="button" aria-label="Save Verona Ergonomic Task to wishlist" class="wishlist-btn absolute top-gutter-sm right-gutter-sm w-9 h-9 rounded-full bg-surface-container-lowest text-charcoal-black flex items-center justify-center border border-outline-variant transition-colors duration-state-change hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-accent text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4.9 (203)</span>
+                </div>
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Verona Ergonomic Task</h3>
+                <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+                  <span class="font-mono text-mono-md text-charcoal-black tabular-nums" data-design-text-token="mono-md">$420</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="mono-sm">$479</span>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+                <button type="button" data-product="Verona Ergonomic Task" data-price="$420" class="add-to-cart-btn flex-1 min-h-[40px] px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change hover:bg-dark-grey">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+                <button type="button" aria-label="Quick view Verona Ergonomic Task" data-qv-name="Verona Ergonomic Task" data-qv-price="$420" data-qv-img="../../images/prod_verona_ergonomic.jpg" data-qv-material="Breathable Mesh &amp; Cast Aluminum" class="quick-view-btn w-10 h-10 shrink-0 rounded-full bg-surface-container text-charcoal-black flex items-center justify-center hover:bg-surface-container-high transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 4: Solis Swivel Recliner -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuXxse5AfwOHBPr58wNIQt5LcYw78-h4OELTKZb59tDHacKOO5iQY6XGskDjdj9sKejXMQ-LETyisB5XuZVM-Mgvo7KJaJdPTgCwmrVTX7C5kNWD8lLKtF4OYv3qY6DMxT4K-WfE_gvgw3PhvQvKoc_ThsVZzqDv_uvVFvAwt4PBLOCD9kwHpNaxvPOo3SfEJr-HnwhsVMu3jMQ1bfGR-a8h_AJFZk4Lb6FXEIan14CAEregXLcteWmYBz9nA" alt="Solis Swivel Recliner in oatmeal linen" class="w-full h-full object-cover" data-stitch-original-src="b7c7e85924432052===../../images/prod_solis_recliner.jpg">
+                <button type="button" aria-label="Save Solis Swivel Recliner to wishlist" class="wishlist-btn absolute top-gutter-sm right-gutter-sm w-9 h-9 rounded-full bg-surface-container-lowest text-charcoal-black flex items-center justify-center border border-outline-variant transition-colors duration-state-change hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-accent text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4.7 (58)</span>
+                </div>
+                <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Solis Swivel Recliner</h3>
+                <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+                  <span class="font-mono text-mono-md text-charcoal-black tabular-nums" data-design-text-token="mono-md">$540</span>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+                <button type="button" data-product="Solis Swivel Recliner" data-price="$540" class="add-to-cart-btn flex-1 min-h-[40px] px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change hover:bg-dark-grey">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+                <button type="button" aria-label="Quick view Solis Swivel Recliner" data-qv-name="Solis Swivel Recliner" data-qv-price="$540" data-qv-img="../../images/prod_solis_recliner.jpg" data-qv-material="Oatmeal Linen &amp; Walnut Base" class="quick-view-btn w-10 h-10 shrink-0 rounded-full bg-surface-container text-charcoal-black flex items-center justify-center hover:bg-surface-container-high transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Explore Our Collection (Asymmetric Editorial Showcase) -->
+      <section id="collection" class="py-section-md bg-surface">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-charcoal-black text-balance" data-design-text-token="headline-lg-mobile">
+              Designed for Every Comfort
+            </h2>
+            <p class="font-body text-body-lg text-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+              From everyday essentials to premium statement pieces, explore chairs for every need and every space.
+            </p>
+            <div class="pt-gutter-xs">
+              <a href="#bestsellers" class="inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-dark-grey transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore All 60+ Styles</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Asymmetric Image Composition -->
+          <div class="lg:col-span-7 grid grid-cols-12 gap-gutter-md items-end">
+            <div class="col-span-7 rounded-lg overflow-hidden bg-surface-container aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZ38eJEUnbi6qj4Olfo2_IV613N_7Pteo13WHhPO7peEx9C4cy2K1zB8p5Q8mcq3akExiZ9a_TONgH6iBYM7MaGLiJvd38n8ShBgtgYqNqKi9y3XHmnD3jGbVxwtZcDc7sFYqgXfTJIKa0HfBi-zhJli2Fom7StyrRBKeHgzIdTBaKEGfZapo--6Hz4Zk55Lo13u4mzJwTa8n1nAO3hl6JZyKZPjdVZBPHvNWLp9FTCvDY8BkqbGVrLg" alt="Sculptural curved accent chair in warm sunlit interior" class="w-full h-full object-cover" data-stitch-original-src="cc466f41c1f6e168===../../images/editorial_tall.jpg">
+            </div>
+            <div class="col-span-5 flex flex-col gap-gutter-md">
+              <div class="rounded-lg overflow-hidden bg-surface-container aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbOYhmKfDWLgXLJ_9CRMHJ3BnQJ_uysfg2nYzr9v1tEc2N-vkFohFSD-JfkCdGInLWKDlthsnE7Hbn4slbKM4tlohz5kf1trfYTU-5RfW5hAV635mIySeo-OYnI8fUov4XRYQ7x1N3uzbK_JK_ymDqs-S7PXJsv-2SMtT3wlScY8luofVn-_KUZAu1xX6861XHyQgyql9KgssudcHZl91dFI2D6P6p2ipGtY6p5uwUVdwL4DCFVXZfgQ" alt="Trio of oak, woven rattan, and charcoal chairs in gallery loft" class="w-full h-full object-cover" data-stitch-original-src="f7672022e582ee1e===../../images/editorial_wide.jpg">
+              </div>
+              <div class="p-gutter-md rounded-md bg-surface-container border border-outline-variant">
+                <p class="font-mono text-mono-sm text-terracotta-deep uppercase" data-design-text-token="mono-sm">14 Categories</p>
+                <p class="font-body text-body-sm text-charcoal-black mt-gutter-xs" data-design-text-token="body-sm">Dining, studio, lounge, and outdoor seating curated in one place.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. Why Choose Us? -->
+      <section id="why-us" class="py-section-md bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-charcoal-black" data-design-text-token="headline-lg-mobile">Why Choose Us</h2>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md sm:gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant h-full">
+              <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">chair</span>
+              <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Wide Variety</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">60+ chair designs across 14 distinct home and workspace categories.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant h-full">
+              <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">verified</span>
+              <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Quality Products</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Carefully selected chairs crafted from durable timber, steel, and textiles.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant h-full">
+              <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">weekend</span>
+              <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Comfort First</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Designed for everyday comfort, whether dining, reading, or working.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant h-full">
+              <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">support_agent</span>
+              <h3 class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Customer Support</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Friendly shopping assistance via WhatsApp and showroom consultations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Special Collection Banner -->
+      <section class="py-section-md bg-surface">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl">
+          <div class="relative rounded-xl overflow-hidden bg-surface-container min-h-[280px] sm:min-h-[340px] flex items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDO-iRmNbcpjH_pXktQcvp4Z7WUJHWHw9pVCCPK0x9jghIx2irQCvbmCzkG3YzBYc1WTMVeumsNRyLCzlt113X5sUxzJvCfnW8wDVzx86fllmWa0UJLk2TM0znvHnnpo6xWIMV2qj_FNo052BS1LRvSxA6Q8nI96beR9Uzk39dEJZC-kTnrrRiN1JGqZD6uCliVk05TCiMGAv67z6FZ3sT6YkEaRIP9ev52wdj6H5l13WlV6gTpNA" alt="Serene reading corner with warm terracotta leather lounge chair" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="f25d7ed245ea9643===../../images/promo_banner.jpg">
+            <div class="absolute inset-0 bg-gradient-to-r from-charcoal-black/85 via-charcoal-black/55 to-transparent"></div>
+            <div class="relative z-10 p-gutter-xl sm:p-section-md max-w-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg-mobile">
+                Upgrade Your Space. Upgrade Your Comfort.
+              </h2>
+              <div>
+                <a href="#bestsellers" class="inline-flex items-center justify-center min-h-[44px] px-gutter-xl py-gutter-md rounded-full bg-surface-container-lowest text-charcoal-black font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore All Chairs</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Customer Testimonials -->
+      <section id="testimonials" class="py-section-md bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-charcoal-black" data-design-text-token="headline-lg-mobile">Customer Stories</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Placeholder reviews — replace with verified customer feedback.</p>
+          </div>
+
+          <div class="flex gap-gutter-md overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-xs lg:grid lg:grid-cols-3">
+            <article class="snap-start shrink-0 w-72 sm:w-80 lg:w-auto p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-title text-title-md text-charcoal-black">ER</span>
+                  <div>
+                    <p class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Elena R.</p>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Sample Review</p>
+                  </div>
+                </div>
+                <div class="flex items-center text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                &#34;The Aurelia lounge chair transformed our reading corner. The boucle texture and oak legs feel genuinely architectural.&#34;
+              </p>
+            </article>
+
+            <article class="snap-start shrink-0 w-72 sm:w-80 lg:w-auto p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-title text-title-md text-charcoal-black">MT</span>
+                  <div>
+                    <p class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Marcus T.</p>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Sample Review</p>
+                  </div>
+                </div>
+                <div class="flex items-center text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                &#34;Ordered six Kanso dining chairs after chatting on WhatsApp for wood finish photos. Comfortable through long dinners.&#34;
+              </p>
+            </article>
+
+            <article class="snap-start shrink-0 w-72 sm:w-80 lg:w-auto p-gutter-lg rounded-lg bg-surface-container-lowest border border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-title text-title-md text-charcoal-black">SL</span>
+                  <div>
+                    <p class="font-title text-title-md text-charcoal-black" data-design-text-token="title-md">Sofia L.</p>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Sample Review</p>
+                  </div>
+                </div>
+                <div class="flex items-center text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                &#34;The Verona task chair blends seamlessly into our home study without looking bulky. Smooth mobile ordering.&#34;
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- I. Footer -->
+    <footer id="footer" class="bg-charcoal-black text-warm-off-white pt-section-md pb-section-lg">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-md text-on-primary" data-design-text-token="headline-md">Sella</span>
+          <p class="font-body text-body-sm text-surface-container" data-design-text-token="body-sm">
+            Curated seating studio offering 60+ chair designs across dining, ergonomic office, lounge, and outdoor living.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Shop Categories</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-surface-container">
+            <li><a href="#categories" class="hover:text-on-primary">Office &amp; Ergonomic Chairs</a></li>
+            <li><a href="#categories" class="hover:text-on-primary">Dining &amp; Wooden Chairs</a></li>
+            <li><a href="#categories" class="hover:text-on-primary">Lounge &amp; Recliner Chairs</a></li>
+            <li><a href="#categories" class="hover:text-on-primary">Bar, Visitor &amp; Outdoor</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Quick Links</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-surface-container">
+            <li><a href="#bestsellers" class="hover:text-on-primary">All Products</a></li>
+            <li><a href="#why-us" class="hover:text-on-primary">About Us</a></li>
+            <li><a href="#testimonials" class="hover:text-on-primary">Customer Reviews</a></li>
+            <li><a href="#footer" class="hover:text-on-primary">Terms &amp; Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Contact &amp; WhatsApp</h3>
+          <p class="font-body text-body-sm text-surface-container" data-design-text-token="body-sm">Showroom: 214 Mercer St, Design District</p>
+          <p class="font-mono text-mono-sm text-surface-container tabular-nums" data-design-text-token="mono-sm">hello@sellaseating.com</p>
+          <a href="#whatsapp-enquiry" class="inline-flex self-start items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-terracotta-deep text-on-terracotta-deep font-label text-label-md mt-gutter-xs">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">WhatsApp Support</span>
+          </a>
+          <div class="flex items-center gap-gutter-md pt-gutter-xs font-label text-label-md text-surface-container">
+            <a href="#footer" class="hover:text-on-primary">Instagram</a>
+            <a href="#footer" class="hover:text-on-primary">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Enquiry Button (Mobile-First One-Handed Access) -->
+    <a id="whatsapp-enquiry" href="#footer" aria-label="Enquire on WhatsApp" class="fixed bottom-gutter-lg right-gutter-lg z-30 inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-lg rounded-full bg-charcoal-black text-on-primary border border-outline-variant shadow-lg hover:bg-terracotta-deep transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">chat</span>
+      <span class="font-label text-label-md" data-design-text-token="label-md">WhatsApp</span>
+    </a>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal" hidden class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-gutter-md">
+      <div id="qv-backdrop" class="fixed inset-0 bg-charcoal-black/55"></div>
+      <div class="relative z-10 w-full max-w-md rounded-xl bg-surface-container-lowest border border-outline-variant overflow-hidden">
+        <div class="relative aspect-[4/3] bg-surface-container">
+          <img id="qv-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCJQguAoo5TBiFpWD2RjGFnlwb6BYOtA28AKYAHf1PkjdIe4EZ19b-nH6Xvh_OHcktAz28h11DS3-3N0R9Grv90F1YATH9RgxgFwDwEVCUXikbgu3t_llqZN5yJ5rs_mhS_BznOjQ6LJnDxzthW9O4qcA4e4eOisVoWYXEZ0dED5H7VqD75w72uY8kcgIAGWgYP9d8VKVqfeaZNcILOmNoPJ_qLEWtZvK55UGgQl0cMLONmNQ-aLrJ3xT9uxQSI" alt class="w-full h-full object-cover" data-stitch-original-src="7c6c9cb7b0ff34f2===../../images/prod_aurelia_lounge.jpg">
+          <button id="qv-close" type="button" aria-label="Close quick view" class="absolute top-gutter-sm right-gutter-sm w-10 h-10 rounded-full bg-surface-container-lowest text-charcoal-black flex items-center justify-center border border-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between gap-gutter-md">
+            <h3 id="qv-title" class="font-headline text-headline-md text-charcoal-black">Aurelia Boucle Lounge</h3>
+            <span id="qv-price" class="font-mono text-mono-md text-charcoal-black tabular-nums">$389</span>
+          </div>
+          <p id="qv-material" class="font-body text-body-md text-on-surface-variant">Terracotta Boucle &amp; Solid Oak</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-sm">
+            <button id="qv-add-btn" type="button" class="flex-1 min-h-[44px] px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-dark-grey transition-colors duration-state-change">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const menuOpen = document.getElementById('mobile-menu-open');
+      const menuClose = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-drawer');
+      const drawerBackdrop = document.getElementById('drawer-backdrop');
+      const searchToggle = document.getElementById('search-toggle');
+      const searchPanel = document.getElementById('search-bar-panel');
+      const bagBadge = document.getElementById('bag-badge')?.querySelector('span');
+      const wishlistBadge = document.getElementById('wishlist-badge')?.querySelector('span');
+
+      let bagCount = 1;
+      let wishlistCount = 2;
+
+      function closeDrawer() {
+        if (drawer) drawer.hidden = true;
+      }
+
+      menuOpen?.addEventListener('click', () => {
+        if (drawer) drawer.hidden = false;
+      });
+      menuClose?.addEventListener('click', closeDrawer);
+      drawerBackdrop?.addEventListener('click', closeDrawer);
+      document.querySelectorAll('.drawer-link').forEach((link) => {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      searchToggle?.addEventListener('click', () => {
+        if (searchPanel) searchPanel.hidden = !searchPanel.hidden;
+      });
+
+      document.querySelectorAll('.wishlist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const icon = btn.querySelector('.material-symbols-outlined');
+          const active = btn.getAttribute('data-saved') === 'true';
+          if (active) {
+            btn.setAttribute('data-saved', 'false');
+            if (icon) {
+              icon.textContent = 'favorite_border';
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+            wishlistCount = Math.max(0, wishlistCount - 1);
+          } else {
+            btn.setAttribute('data-saved', 'true');
+            if (icon) {
+              icon.textContent = 'favorite';
+              icon.style.fontVariationSettings = "'FILL' 1";
+            }
+            wishlistCount += 1;
+          }
+          if (wishlistBadge) wishlistBadge.textContent = String(wishlistCount);
+        });
+      });
+
+      document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          bagCount += 1;
+          if (bagBadge) bagBadge.textContent = String(bagCount);
+          const label = btn.querySelector('span');
+          if (label) {
+            const orig = label.textContent;
+            label.textContent = 'Added';
+            setTimeout(() => { label.textContent = orig; }, 900);
+          }
+        });
+      });
+
+      const qvModal = document.getElementById('quick-view-modal');
+      const qvClose = document.getElementById('qv-close');
+      const qvBackdrop = document.getElementById('qv-backdrop');
+      const qvTitle = document.getElementById('qv-title');
+      const qvPrice = document.getElementById('qv-price');
+      const qvMaterial = document.getElementById('qv-material');
+      const qvImage = document.getElementById('qv-image');
+      const qvAddBtn = document.getElementById('qv-add-btn');
+
+      document.querySelectorAll('.quick-view-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (qvTitle) qvTitle.textContent = btn.getAttribute('data-qv-name') || '';
+          if (qvPrice) qvPrice.textContent = btn.getAttribute('data-qv-price') || '';
+          if (qvMaterial) qvMaterial.textContent = btn.getAttribute('data-qv-material') || '';
+          if (qvImage) qvImage.src = btn.getAttribute('data-qv-img') || '';
+          if (qvModal) qvModal.hidden = false;
+        });
+      });
+
+      function closeQv() {
+        if (qvModal) qvModal.hidden = true;
+      }
+
+      qvClose?.addEventListener('click', closeQv);
+      qvBackdrop?.addEventListener('click', closeQv);
+      qvAddBtn?.addEventListener('click', () => {
+        bagCount += 1;
+        if (bagBadge) bagBadge.textContent = String(bagCount);
+        closeQv();
+      });
+    })();
+  </script>
+
+
+</body></html>
