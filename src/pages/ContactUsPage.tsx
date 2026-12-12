@@ -76,7 +76,7 @@ export function ContactUsPage() {
               <div>
                 <h3 className="font-title text-[15px] font-semibold text-charcoal-black">Email</h3>
                 <p className="font-mono text-xs text-on-surface-variant">
-                  hello@sellaseating.com
+                  hello@mbcseating.com
                 </p>
               </div>
             </div>

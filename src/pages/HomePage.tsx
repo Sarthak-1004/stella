@@ -198,7 +198,7 @@ export function HomePage() {
               <div className="rounded-2xl overflow-hidden bg-surface-container aspect-[4/3] border border-outline-variant">
                 <img
                   src={EDITORIAL_IMAGE}
-                  alt="Curated timber, leather, and boucle chairs in the Sella studio"
+                  alt="Curated timber, leather, and boucle chairs in the MBC studio"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
@@ -296,7 +296,7 @@ export function HomePage() {
               Customer Stories
             </h2>
             <p className="font-body text-xs text-on-surface-variant">
-              Notes from architects, studios, and homes living with Sella seating.
+              Notes from architects, studios, and homes living with MBC seating.
             </p>
           </div>
 

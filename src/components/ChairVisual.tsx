@@ -109,7 +109,7 @@ export function ChairVisual({
           <ChairSilhouetteSvg silhouette={silhouette} accentColor={accentColor} />
         </div>
         <div className="w-full flex items-center justify-between text-xs font-mono text-on-surface-variant border-t border-outline-variant pt-2">
-          <span>Sella Studio Spec</span>
+          <span>MBC Studio Spec</span>
           <span>1:10 Elevation</span>
         </div>
       </div>

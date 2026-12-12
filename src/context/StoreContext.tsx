@@ -262,10 +262,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const openWhatsAppModal = (payload?: Partial<WhatsAppContextPayload>) => {
     setWhatsAppModal({
-      title: payload?.title ?? 'Sella WhatsApp Concierge',
+      title: payload?.title ?? 'MBC WhatsApp Concierge',
       prefilledMessage:
         payload?.prefilledMessage ??
-        'Hi Sella team! Could you share fabric swatches and delivery timing for your chairs?',
+        'Hi MBC team! Could you share fabric swatches and delivery timing for your chairs?',
     });
   };
 

@@ -49,7 +49,7 @@ export function Header() {
               onClick={() => navigate('home')}
               className="font-display text-2xl font-medium text-charcoal-black tracking-tight whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
             >
-              Sella
+              MBC
             </button>
           </div>
 
@@ -183,7 +183,7 @@ export function Header() {
           <aside className="relative w-80 max-w-[85vw] min-h-screen bg-surface p-6 flex flex-col justify-between z-10 border-r border-outline-variant overflow-y-auto">
             <div className="flex flex-col gap-6">
               <div className="flex items-center justify-between">
-                <span className="font-display text-2xl font-medium text-charcoal-black">Sella</span>
+                <span className="font-display text-2xl font-medium text-charcoal-black">MBC</span>
                 <button
                   type="button"
                   onClick={() => setDrawerOpen(false)}
@@ -243,7 +243,7 @@ export function Header() {
                   }}
                   className="text-left py-3 border-b border-outline-variant font-title text-base font-semibold text-charcoal-black"
                 >
-                  About Sella
+                  About MBC
                 </button>
                 <button
                   type="button"

@@ -13,7 +13,7 @@ export function Footer() {
             onClick={() => navigate('home')}
             className="text-left font-display text-2xl font-medium text-on-primary"
           >
-            Sella
+            MBC
           </button>
           <p className="font-body text-xs leading-relaxed text-surface-container">
             Curated seating studio offering 60+ chair designs across dining, ergonomic office, lounge, and outdoor living.
@@ -110,7 +110,7 @@ export function Footer() {
             Showroom: 214 Mercer St, Design District
           </p>
           <p className="font-mono text-xs text-surface-container tabular-nums">
-            hello@sellaseating.com
+            hello@mbcseating.com
           </p>
           <button
             type="button"

@@ -15,13 +15,13 @@ export function AboutUsPage() {
             Seating Crafted for Quiet, Everyday Living
           </h1>
           <p className="font-body text-base leading-relaxed text-on-surface text-pretty max-w-prose">
-            Sella began with a simple belief: the chair you sit in shapes how you work, dine, and unwind. We curate 60+ thoughtful designs across 14 categories, balancing ergonomic support with warm, tactile materials.
+            MBC began with a simple belief: the chair you sit in shapes how you work, dine, and unwind. We curate 60+ thoughtful designs across 14 categories, balancing ergonomic support with warm, tactile materials.
           </p>
         </div>
         <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-surface-container aspect-[4/3] border border-outline-variant">
           <img
             src={EDITORIAL_IMAGE}
-            alt="Sella furniture studio and material library"
+            alt="MBC furniture studio and material library"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover"
           />

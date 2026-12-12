@@ -304,7 +304,7 @@ export function ProductDetailsPage() {
                 onClick={() =>
                   openWhatsAppModal({
                     title: `Enquire: ${product.name}`,
-                    prefilledMessage: `Hi Sella team! I'm interested in the ${product.name} in ${selectedColor} (Qty: ${quantity}). Could you share delivery timing and swatch details?`,
+                    prefilledMessage: `Hi MBC team! I'm interested in the ${product.name} in ${selectedColor} (Qty: ${quantity}). Could you share delivery timing and swatch details?`,
                   })
                 }
                 className="inline-flex items-center justify-center gap-1.5 min-h-12 px-5 rounded-full bg-terracotta-deep text-on-terracotta-deep font-label text-sm font-semibold hover:bg-charcoal-black transition-colors whitespace-nowrap"
@@ -357,7 +357,7 @@ export function ProductDetailsPage() {
           onClick={() =>
             openWhatsAppModal({
               title: `Enquire: ${product.name}`,
-              prefilledMessage: `Hi Sella team! I'm interested in the ${product.name} in ${selectedColor}.`,
+              prefilledMessage: `Hi MBC team! I'm interested in the ${product.name} in ${selectedColor}.`,
             })
           }
           aria-label="WhatsApp Enquiry"

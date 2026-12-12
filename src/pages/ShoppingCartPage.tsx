@@ -41,7 +41,7 @@ export function ShoppingCartPage() {
     e.preventDefault();
     if (!customerName.trim() || !phone.trim() || !address.trim()) return;
 
-    const orderNum = `SL-${Math.floor(1040 + Math.random() * 8900)}`;
+    const orderNum = `MBC-${Math.floor(1040 + Math.random() * 8900)}`;
     setLastOrder({
       orderNumber: orderNum,
       customerName: customerName.trim(),
@@ -77,7 +77,7 @@ export function ShoppingCartPage() {
       .join('\n');
     openWhatsAppModal({
       title: 'Order via WhatsApp',
-      prefilledMessage: `Hi Sella team! I'd like to place an order for:\n${summaryLines}\nEstimated Total: $${cartTotal}`,
+      prefilledMessage: `Hi MBC team! I'd like to place an order for:\n${summaryLines}\nEstimated Total: $${cartTotal}`,
     });
   };
 
